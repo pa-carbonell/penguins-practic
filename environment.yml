@@ -1,0 +1,11 @@
+name: penguins-practic
+channels:
+  - defaults
+dependencies:
+  - python=3.13
+  - pandas
+  - seaborn
+  - scikit-learn=1.9.1
+  - flask
+  - requests
+  - ipykernel
